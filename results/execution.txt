@@ -1,0 +1,40 @@
+Python 3.12.14
+Учебные данные из исходных заданий. Реальный вывод программ.
+
+=== Практика 4.1 · exercise_4_1.py ===
+Timur
+Vasya
+Katya
+Успешно
+
+=== Практика 4.2 · exercise_4_2.py ===
+Ilya
+Vika
+Lisa
+Vlad
+Успешно
+Глобальный список после вызова: ['Ilya', 'Galina', 'Timur', 'Vasya', 'Katya']
+Глобальный список не изменился: True
+
+=== Практика 4.3 · exercise_4_3.py ===
+Ilya - 1
+Galina - 3
+Timur - 4
+Vasya - 4
+Katya - 3
+
+=== Практика 4.4 · exercise_4_4.py ===
+['Ilya', 'Galina', 'Timur', 'Vasya', 'Katya']
+
+=== Практика 4.5 · exercise_4_5.py ===
+1
+
+=== Практика 4.6 · exercise_4_6.py ===
+Galina
+Успешно
+
+=== Практика 4.7 · exercise_4_7.py ===
+['Galina', 'Ilya', 'Katya', 'Timur', 'Vasya']
+
+=== Практика 4.8 · exercise_4_8.py ===
+[4, 3, 4, 2, 3]
